@@ -1,0 +1,138 @@
+<html>
+    <head>
+        <title>357 Stealer</title>
+        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=VT323" />
+        <link rel="shortcut icon" href="https://i.imghippo.com/files/m7569c.PNG">
+        <style>
+            #TopDiv {
+                width: 100vw;
+                height: 6vw;
+                background: linear-gradient(to right, #f1faee, #a3d5ff);
+                text-align: center;
+                vertical-align:sub;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 0.1vw;
+                align-items: center;
+                position: fixed;
+                box-shadow: 0 2vh 2vh -2vh #5d576b;
+            }
+            body {
+                font-family: VT323; 
+                padding: none;
+                margin: 0;
+                border: none;
+                background-color: #5d576b;
+                font-size: 3vw;
+                overflow-x: hidden;
+                text-align: center;
+                scrollbar-width: none;
+            }
+            #topImage {
+                width: auto;
+                height: 100%;
+                margin: none;
+                padding: none;
+                margin: none;
+                padding: none;
+                font-size: 4vw;
+                padding: none;
+                float: left;
+                border: none;
+                border-radius: 1vw;
+            }
+            .topButton {
+                font-family: VT323; 
+                width: 15vw;
+                height: 100%;
+                float: left;
+                margin-left: 10vw;
+                outline: none;
+                background-color: transparent;
+                border: none;
+                font-size: 4vw;
+            }
+            .highlight {
+                text-decoration: none; background: linear-gradient(to right, #f1faee, #a3d5ff); color: transparent;background-clip: text;
+                font-size: 4vw;
+            }
+            .img {
+                height: 2.5vw;
+                border-radius: 5%;
+                width: fit-content;
+                float: left;
+                margin-right: 2vw;
+            }
+            .information_block {
+                padding: 1vw;
+                width: 80vw;
+                background: linear-gradient(to right, #f1faee, #a3d5ff);
+                margin: auto;
+                border-radius: 1vw;
+                height: fit-content;
+                text-align: center;
+                margin-bottom: 3vh;
+            }
+            .innerinfoblock {
+                padding: 1vw;
+                width: 80%;
+                background-color: #5d576b;
+                margin: auto;
+                border-radius: 1vw;
+                height: fit-content;
+                text-align: center;
+                margin-bottom: 3vh;
+            }
+            .innertext{
+                float: left; color: black; font-size: 2vw;
+            }
+        </style>
+    </head> 
+    <body onload='const h = document.getElementById("chatbox"); h.scrollTop = h.scrollHeight'>
+        <div id="TopDiv">
+            <img id="topImage" onclick="window.location.href= '/'" src="https://i.imghippo.com/files/m7569c.PNG">
+            <button class="topButton" onclick="window.location.href= '/logs'">
+                logs
+            </button>
+            <button class="topButton" onclick="window.location.href= '/setting'">
+                settings
+            </button>
+            <button class="topButton" onclick="window.location.href= '/build'">
+                build
+            </button>
+        </div>
+        <br><br><br>
+        
+        <div class="information_block">
+            System Information <br>
+            <a class="innertext" style="margin-right: 1vw;">Country: RU</a>
+            <img class="img" src="https://ipdata.co/flags/ru.png"><br>
+            <a class="innertext" style="margin-right: 1vw;">MAC: 00:00:00:00:00:00</a><br>
+            <a class="innertext" style="margin-right: 1vw;">IP: 52.52.52.52</a><br>
+            <a class="innertext" style="margin-right: 1vw;">Motherboard: ASUSTeK COMPUTER INC.</a><br>
+            <a class="innertext" style="margin-right: 1vw;">CPU: AMD Ryzen 5 3500X 6-Core Processor</a><br>
+            <a class="innertext" style="margin-right: 1vw;">language: ru</a><br>
+        </div>
+        <div class="information_block" style="width: 60vw;"></div>
+        <div class="information_block">
+            Steam <br>
+            <div class="innerinfoblock">
+                <img class="img" style="height: 4vw;" src="https://avatars.steamstatic.com/9a15278e1086bb6f57d0fc1fbde0fc77cec32f1d_full.jpg"> 
+                <a class="innertext" href="https://steamcommunity.com/profiles/76561199490058754/" style="margin-right: 1vw;">Account Name</a><br><br>
+                <a class="innertext" style="margin-right: 1vw; margin-left: 10%;">Real Name: Ivan Ivanov</a><br>
+                <a class="innertext" style="margin-right: 1vw; margin-left: 10%;">Create Time: 1488-01-01</a><br>
+                <a class="innertext" style="margin-right: 1vw; margin-left: 10%;">Country: Ru</a><br>
+            </div>
+        </div>
+        <div class="information_block" style="width: 60vw;"></div>
+        <div class="information_block">
+            Browsers <br>
+            <div class="innerinfoblock">
+                <a class="innertext">OperaGX - Found</a><br>
+                <a class="innertext">Chrome - Found</a><br>
+                <a class="innertext">FireFox - Found</a><br>
+            </div>
+        </div>
+        <div class="information_block" style="width: 60vw;"></div>
+
+    </body>
+</html>

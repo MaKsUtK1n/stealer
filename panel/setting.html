@@ -1,0 +1,183 @@
+<html>
+    <head>
+        <title>357 Stealer</title>
+        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=VT323" />
+        <link rel="shortcut icon" href="https://i.imghippo.com/files/m7569c.PNG">
+        <style>
+            #TopDiv {
+                width: 100vw;
+                height: 6vw;
+                background: linear-gradient(to right, 1CL, 2CL);
+                text-align: center;
+                vertical-align:sub;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 0.1vw;
+                align-items: center;
+                position: fixed;
+            }
+            body {
+                font-family: VT323; 
+                padding: none;
+                margin: 0;
+                border: none;
+                background-color: BCR;
+                font-size: 3vw;
+                overflow-x: hidden;
+                text-align: center;
+                scrollbar-width: none;
+            }
+            #topImage {
+                width: auto;
+                height: 100%;
+                margin: none;
+                padding: none;
+                margin: none;
+                padding: none;
+                font-size: 4vw;
+                padding: none;
+                float: left;
+                border: none;
+                border-radius: 1vw;
+            }
+            .topButton {
+                font-family: VT323; 
+                width: 15vw;
+                height: 100%;
+                float: left;
+                margin-left: 10vw;
+                outline: none;
+                background-color: transparent;
+                border: none;
+                font-size: 4vw;
+            }
+            .highlight {
+                text-decoration: none; background: linear-gradient(to right, 1CL, 2CL); color: transparent;background-clip: text;
+                font-size: 4vw;
+            }
+            .circle {
+            width: 9vw;
+            height: 9vw;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.175);
+            border-radius: 50%;
+            outline: none;
+            border: none;
+            transition: 0.5s all;
+            margin-left: 6vw;
+            margin-right: 6vw;
+            }
+            .circle:hover {
+                box-shadow: 0 0 40px rgba(0, 0, 0, 0.588);
+            }
+            #theme1 {
+                background: linear-gradient(45deg, #393e41 0, #393e41 50%, #8d99ae 50%, #4f6d7a 100%);
+            }
+            #theme2 {
+                background: linear-gradient(45deg, #5d576b 0, #5d576b 50%, #f1dede 50%, #d496a7 100%);
+            }
+            #theme3 {
+                background: linear-gradient(45deg, #e0e2db 0, #e0e2db 50%, #8d99ae 50%, #2b2d42 100%);
+            }
+            #theme4 {
+                background: linear-gradient(45deg, #5d576b 0, #5d576b 50%, #f1faee 50%, #a3d5ff 100%);
+            }
+            .sub {
+                width: 20vw;
+                height: 40vh;
+                background: linear-gradient(to right, 1CL, 2CL);
+                float: left;
+                margin: 3vw;
+                border-radius: 1vw;
+                transition: 1s all;
+            }
+            .sub:hover{
+                box-shadow: 0 0 2vw rgba(0, 0, 0, 0.507);
+            }
+            #subs {
+                display: flex;
+                align-items: center;
+                align-content: center;
+                justify-content: space-between;
+                flex-flow: row nowrap;
+                width: 80vw;
+                margin: auto;
+            }
+            .subbutton {
+                width: 60%;
+                height: 20%;
+                background-color: BCR;
+                outline: none;
+                border: none;
+                border-radius: 1vw;
+                font-family: VT323; 
+                font-size: 3vw;
+                transition: 1s all;
+            }
+            .subbutton:hover {
+                box-shadow: 0 0 1vw rgba(0, 0, 0, 0.507);
+            }
+            #accountbuttons {
+                display: flex;
+                align-items: center;
+                align-content: center;
+                justify-content: space-between;
+                flex-flow: row nowrap;
+                width: 60vw;
+                margin: auto;
+            }
+            .accountbutton {
+                width: fit-content;
+                min-width: 20vw;
+                max-width: 30vw;
+                padding-left: 1vw;
+                padding-right: 1vw;
+                height: 20vh;
+                background: linear-gradient(to right, 1CL, 2CL);
+                float: left;
+                margin: 3vw;
+                border-radius: 1vw;
+                transition: 1s all;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            .accountbutton:hover {
+                cursor: pointer;
+                box-shadow: 0 0 1vw rgba(0, 0, 0, 0.507);
+            }
+        </style>
+    </head>
+
+    <body onload='const h = document.getElementById("chatbox"); h.scrollTop = h.scrollHeight'>
+        <div id="TopDiv">
+            <img id="topImage" onclick="window.location.href= '/'" src="https://i.imghippo.com/files/m7569c.PNG">
+            <button class="topButton" onclick="window.location.href= '/logs'">
+                logs
+            </button>
+            <button class="topButton" onclick="window.location.href= '/setting'">
+                settings
+            </button>
+            <button class="topButton" onclick="window.location.href= '/build'">
+                build
+            </button>
+        </div>
+        <br><br><br>
+        <a class="highlight">Theme settings</a> <br><br>
+        <button class="circle" id="theme1" onclick="window.location.href = '/setting/set_theme/1'"></button>
+        <button class="circle" id="theme2" onclick="window.location.href = '/setting/set_theme/2'"></button>
+        <button class="circle" id="theme3" onclick="window.location.href = '/setting/set_theme/3'"></button>
+        <button class="circle" id="theme4" onclick="window.location.href = '/setting/set_theme/4'"></button><br><br><br>
+        
+        <a class="highlight">Subscription</a> <br><br>
+        %SUBSCRIBE% <br><br>
+        <a class="highlight">%NAME% settings</a> <br><br>
+        <div id="accountbuttons">
+            <div class="accountbutton" onclick="window.location.href = '/setting/logout'">
+                Log Out
+            </div>
+            <div class="accountbutton" onclick="window.location.href = '/setting/clearsessions'">
+                Clear Sessions
+            </div>
+        </div>
+
+    </body>
+</html>

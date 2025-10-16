@@ -1,0 +1,231 @@
+<html>
+    <head>
+        <title>357 Stealer</title>
+        <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=VT323" />
+        <link rel="shortcut icon" href="https://i.imghippo.com/files/m7569c.PNG">
+        <style>
+            #TopDiv {
+                width: 100vw;
+                height: 6vw;
+                background: linear-gradient(to right, 1CL, 2CL);
+                text-align: center;
+                vertical-align:sub;
+                font-family: Arial, Helvetica, sans-serif;
+                padding: 0.1vw;
+                align-items: center;
+                position: fixed;
+            }
+            body {
+                font-family: VT323; 
+                padding: none;
+                margin: 0;
+                border: none;
+                background-color: BCR;
+                font-size: 3vw;
+                overflow-x: hidden;
+                text-align: center;
+            }
+            #topImage {
+                width: auto;
+                height: 100%;
+                margin: none;
+                padding: none;
+                margin: none;
+                padding: none;
+                font-size: 4vw;
+                padding: none;
+                float: left;
+                border: none;
+                border-radius: 1vw;
+            }
+            .topButton {
+                font-family: VT323; 
+                width: 15vw;
+                height: 100%;
+                float: left;
+                margin-left: 10vw;
+                outline: none;
+                background-color: transparent;
+                border: none;
+                font-size: 4vw;
+            }
+            .highlight {
+                text-decoration: none; background: linear-gradient(to right, 1CL, 2CL); color: transparent;background-clip: text;
+                font-size: 2vw;
+            }
+            #chatbox {
+                width: 70vw;
+                margin: auto;
+                height: 60vh;
+                overflow-y: scroll;
+                font-family: VT323; 
+                background: linear-gradient(to right, 1CL, 2CL);
+                border-top-left-radius: 1vw;
+                border-top-right-radius: 1vw;
+                padding-bottom: 1vw;
+                scrollbar-width: none;
+            }
+            #form {
+                width: 70vw;
+                background-color:transparent;
+                margin: auto;
+                height: 6vh;
+                background: linear-gradient(to right, 1CL, 2CL);
+                border-bottom-left-radius: 1vw;
+                border-bottom-right-radius: 1vw;
+            }
+            input {
+                width: 70%;
+                height: 100%;
+                float: left;
+                font-family: VT323; 
+                font-size: 70%;
+                outline: none;
+                border: none;
+                padding-left: 1vw;
+                border-top: 0.5vh solid BCR;
+                border-bottom-left-radius: 1vw;
+                transition: 1s all;
+                background-color: transparent;
+            }
+            input::placeholder {
+                color: BCR;
+            }
+            #button {
+                background-color: transparent;
+                border-bottom-right-radius: 1vw;
+                width: 30%;
+                height: 100%;
+                font-family: VT323; 
+                outline: none;
+                border: none;
+                font-size: 70%;
+                border-top: 0.5vh solid BCR;
+                color: BCR;
+                transition: 1s all;
+            }
+            #button:hover{
+                color: black;
+                box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.588);
+            }
+            input:hover, input:focus {
+                box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.588);
+                color: black;
+            }
+            .message {
+                font-size: 2vw;
+                margin: 1vw;
+                margin-right: 70%;
+                flex-direction: column;
+                float: left;
+                max-width: 80%;
+                min-width: 0%;
+                border-radius: 0.5vw;
+                padding-left: 1%;
+                background-color: BCR;
+                width: fit-content;
+                word-wrap: break-word;
+                padding-bottom: 2vh;
+                align-items: start;
+                text-align: start;
+                position: relative;
+            }
+            .mymessage {
+                align-items: start;
+                text-align: start;
+                padding-bottom: 2vh;    
+                font-size: 2vw;
+                flex-direction: column;
+                margin: 1vw;
+                margin-left: 70%;
+                float: right;
+                max-width: 60%;
+                min-width: 0%;
+                width: fit-content;
+                padding-left: 1%;
+                border-radius: 0.5vw;
+                background-color: BCR;
+                word-wrap: break-word;
+                position: relative;
+            }
+            .msgdate {
+                position: absolute;
+                bottom: 0.3vh;
+                right: 1vh;
+                font-size: 1.8vh;
+                text-decoration: none; background: linear-gradient(to right, 1CL, 2CL); color: transparent;background-clip: text;
+            }
+            code {
+                border-radius: 0.1vw;
+                background: linear-gradient(to right, 1CL, 2CL);
+                width: 90%;
+                height: fit-content;
+                font-size: 1.5vw;
+                font-family: VT323; 
+                border: none;
+                outline: none;
+                resize: none;
+                padding: none;
+                margin: none;
+                float: left;
+                align-items:start;
+                text-align: start;
+                padding-left: 1vw;
+            }
+        </style>
+    </head>
+
+    <body onload='const h = document.getElementById("chatbox"); h.scrollTop = h.scrollHeight'>
+        <div id="TopDiv">
+            <img id="topImage" onclick="window.location.href= '/'" src="https://i.imghippo.com/files/m7569c.PNG">
+            <button class="topButton" onclick="window.location.href= '/logs'">
+                logs
+            </button>
+            <button class="topButton" onclick="window.location.href= '/setting'">
+                settings
+            </button>
+            <button class="topButton" onclick="window.location.href= '/build'">
+                build
+            </button>
+        </div>
+        <br>
+Welcome back, %NAME%
+
+<div id="chatbox">
+%MSGS%
+</div>
+<div id="form">
+    <input id="input" type="text" placeholder="Message">
+    <button id="button">Send Message</button>
+</div>
+<br>
+    <script type="text/javascript">
+        const chatbox = document.getElementById("chatbox");
+        socket = new WebSocket('ws://127.0.0.1:444/ws')
+        socket.onmessage = function(event) {
+            chatbox.innerHTML += event.data;
+            chatbox.scrollTop = chatbox.scrollHeight;
+        }
+        
+        function sendMessage() {
+            let message = document.getElementById("input").value;
+            if (socket && message) {
+                socket.send(message);
+                document.getElementById("input").value = "";
+            }
+        }
+    </script>
+    </body>
+</html>
+<script type="text/javascript">
+    
+    var input = document.getElementById("input").addEventListener("keypress", function(event){
+        if (event.key === "Enter") {
+            event.preventDefault();
+            document.getElementById("button").click();
+        }
+    });
+    document.getElementById("button").addEventListener("click", function () {
+        sendMessage();
+    });
+</script>
